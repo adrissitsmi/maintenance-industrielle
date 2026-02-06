@@ -1,0 +1,301 @@
+technicien_id,site_id,specialite,niveau,date_embauche
+1,7,Data industrielle,Confirmé,2017-07-13
+2,4,Électrique,Junior,2020-01-01
+3,5,Mécanique,Confirmé,2017-01-28
+4,7,Électrique,Confirmé,2018-03-27
+5,4,Électrique,Confirmé,2019-10-15
+6,4,Électrique,Confirmé,2023-02-10
+7,7,Automatisme,Junior,2018-12-17
+8,5,Électrique,Senior,2016-01-16
+9,3,Mécanique,Senior,2015-07-03
+10,6,Mécanique,Junior,2015-07-07
+11,5,Automatisme,Junior,2020-10-06
+12,7,Électrique,Confirmé,2021-02-04
+13,6,Data industrielle,Junior,2022-02-05
+14,7,Data industrielle,Confirmé,2015-12-16
+15,3,Électrique,Confirmé,2017-10-22
+16,2,Mécanique,Confirmé,2020-05-15
+17,1,Data industrielle,Senior,2015-04-20
+18,4,Automatisme,Junior,2020-12-14
+19,1,Data industrielle,Senior,2017-09-02
+20,2,Data industrielle,Senior,2017-04-07
+21,5,Mécanique,Junior,2018-06-24
+22,3,Automatisme,Confirmé,2015-11-07
+23,3,Électrique,Junior,2015-01-17
+24,1,Data industrielle,Junior,2020-12-14
+25,2,Mécanique,Confirmé,2016-03-11
+26,5,Automatisme,Senior,2017-12-09
+27,4,Mécanique,Senior,2016-11-05
+28,6,Électrique,Junior,2019-10-06
+29,2,Mécanique,Confirmé,2017-11-13
+30,1,Électrique,Confirmé,2015-03-28
+31,5,Électrique,Junior,2020-02-12
+32,6,Automatisme,Junior,2018-11-25
+33,3,Automatisme,Senior,2023-02-10
+34,7,Data industrielle,Confirmé,2020-10-31
+35,5,Mécanique,Confirmé,2020-01-25
+36,3,Automatisme,Junior,2020-05-02
+37,6,Mécanique,Confirmé,2020-05-15
+38,2,Data industrielle,Confirmé,2022-03-16
+39,2,Data industrielle,Senior,2022-03-19
+40,1,Électrique,Confirmé,2022-09-06
+41,6,Mécanique,Junior,2020-12-27
+42,2,Automatisme,Confirmé,2017-07-23
+43,4,Électrique,Confirmé,2016-07-04
+44,8,Électrique,Junior,2019-04-14
+45,7,Data industrielle,Senior,2017-11-15
+46,6,Électrique,Senior,2022-12-06
+47,3,Mécanique,Confirmé,2019-10-09
+48,1,Mécanique,Senior,2017-03-03
+49,1,Mécanique,Senior,2021-02-21
+50,5,Électrique,Confirmé,2016-03-09
+51,1,Électrique,Junior,2016-05-14
+52,5,Électrique,Junior,2018-07-19
+53,3,Mécanique,Junior,2021-04-27
+54,8,Data industrielle,Junior,2019-02-15
+55,5,Automatisme,Confirmé,2018-01-06
+56,8,Data industrielle,Confirmé,2018-08-07
+57,8,Électrique,Confirmé,2017-03-16
+58,7,Data industrielle,Senior,2015-03-07
+59,6,Automatisme,Confirmé,2020-11-11
+60,4,Mécanique,Confirmé,2015-03-23
+61,8,Électrique,Senior,2021-02-25
+62,5,Automatisme,Senior,2017-02-13
+63,6,Mécanique,Confirmé,2019-02-14
+64,7,Automatisme,Confirmé,2020-07-13
+65,5,Électrique,Senior,2021-07-22
+66,5,Électrique,Confirmé,2019-09-19
+67,6,Data industrielle,Confirmé,2017-07-15
+68,1,Data industrielle,Junior,2020-09-19
+69,4,Mécanique,Senior,2019-11-15
+70,4,Data industrielle,Junior,2018-11-29
+71,7,Data industrielle,Confirmé,2022-03-12
+72,3,Électrique,Confirmé,2017-11-07
+73,8,Mécanique,Junior,2019-09-09
+74,4,Mécanique,Junior,2019-08-03
+75,6,Automatisme,Junior,2015-11-25
+76,4,Data industrielle,Junior,2020-12-05
+77,5,Data industrielle,Senior,2021-08-12
+78,6,Automatisme,Senior,2020-04-10
+79,5,Électrique,Confirmé,2016-08-28
+80,6,Mécanique,Confirmé,2020-11-19
+81,6,Automatisme,Junior,2022-01-14
+82,6,Automatisme,Junior,2021-04-08
+83,7,Mécanique,Confirmé,2022-06-12
+84,5,Mécanique,Senior,2022-09-25
+85,4,Data industrielle,Confirmé,2017-02-08
+86,2,Électrique,Confirmé,2021-03-15
+87,8,Data industrielle,Confirmé,2020-11-12
+88,3,Mécanique,Senior,2017-05-04
+89,3,Électrique,Confirmé,2016-10-28
+90,3,Électrique,Senior,2022-11-05
+91,6,Automatisme,Senior,2017-03-09
+92,7,Mécanique,Junior,2020-04-13
+93,1,Électrique,Senior,2021-11-19
+94,5,Électrique,Junior,2017-02-16
+95,8,Mécanique,Senior,2018-03-06
+96,5,Automatisme,Junior,2017-01-24
+97,4,Data industrielle,Confirmé,2020-07-22
+98,4,Mécanique,Senior,2018-11-09
+99,6,Électrique,Senior,2023-02-28
+100,4,Électrique,Junior,2016-01-08
+101,8,Automatisme,Confirmé,2015-10-13
+102,3,Mécanique,Senior,2021-09-07
+103,1,Mécanique,Confirmé,2015-12-25
+104,3,Data industrielle,Confirmé,2016-11-15
+105,7,Mécanique,Confirmé,2021-10-27
+106,8,Automatisme,Senior,2019-01-25
+107,4,Data industrielle,Junior,2017-09-27
+108,2,Data industrielle,Confirmé,2017-07-11
+109,5,Automatisme,Confirmé,2018-03-27
+110,5,Automatisme,Confirmé,2020-06-06
+111,1,Data industrielle,Senior,2016-03-10
+112,4,Électrique,Senior,2018-10-14
+113,6,Mécanique,Senior,2019-12-11
+114,7,Mécanique,Junior,2016-01-07
+115,7,Data industrielle,Senior,2022-12-12
+116,5,Électrique,Junior,2022-01-02
+117,6,Data industrielle,Confirmé,2018-06-01
+118,8,Mécanique,Confirmé,2021-06-03
+119,3,Automatisme,Confirmé,2018-05-26
+120,4,Électrique,Senior,2020-06-18
+121,8,Électrique,Senior,2015-01-19
+122,2,Data industrielle,Junior,2021-01-01
+123,2,Automatisme,Senior,2022-03-02
+124,6,Data industrielle,Confirmé,2022-06-17
+125,3,Mécanique,Senior,2020-06-06
+126,1,Mécanique,Junior,2020-02-10
+127,3,Mécanique,Confirmé,2015-07-21
+128,6,Automatisme,Junior,2015-09-02
+129,8,Data industrielle,Senior,2019-07-18
+130,7,Automatisme,Senior,2020-09-20
+131,2,Data industrielle,Senior,2021-09-22
+132,3,Data industrielle,Junior,2020-04-16
+133,1,Automatisme,Senior,2022-07-13
+134,5,Data industrielle,Senior,2019-01-06
+135,5,Électrique,Junior,2019-07-29
+136,7,Mécanique,Confirmé,2020-03-07
+137,5,Data industrielle,Confirmé,2019-09-21
+138,7,Électrique,Junior,2022-08-17
+139,8,Data industrielle,Junior,2018-07-17
+140,4,Automatisme,Junior,2017-08-08
+141,5,Électrique,Junior,2022-11-25
+142,6,Électrique,Senior,2020-03-09
+143,5,Automatisme,Senior,2019-06-10
+144,4,Électrique,Junior,2021-02-28
+145,1,Mécanique,Confirmé,2021-02-09
+146,2,Électrique,Confirmé,2019-08-13
+147,7,Automatisme,Senior,2020-09-21
+148,4,Data industrielle,Junior,2021-05-01
+149,7,Automatisme,Senior,2017-10-12
+150,5,Mécanique,Senior,2022-01-23
+151,3,Mécanique,Junior,2020-08-08
+152,8,Data industrielle,Confirmé,2022-07-22
+153,2,Électrique,Senior,2017-04-24
+154,6,Data industrielle,Junior,2022-09-05
+155,2,Data industrielle,Junior,2016-10-18
+156,3,Électrique,Junior,2022-07-20
+157,6,Data industrielle,Junior,2021-11-04
+158,2,Automatisme,Senior,2022-07-10
+159,3,Data industrielle,Confirmé,2018-02-27
+160,1,Mécanique,Junior,2016-07-25
+161,7,Électrique,Junior,2020-08-29
+162,3,Data industrielle,Senior,2018-06-24
+163,8,Électrique,Confirmé,2016-03-22
+164,4,Data industrielle,Confirmé,2018-09-26
+165,5,Automatisme,Junior,2021-07-30
+166,3,Data industrielle,Junior,2017-04-18
+167,3,Data industrielle,Senior,2021-12-02
+168,8,Data industrielle,Junior,2021-01-08
+169,7,Automatisme,Senior,2016-06-09
+170,5,Data industrielle,Senior,2020-04-29
+171,4,Électrique,Junior,2020-12-31
+172,7,Automatisme,Senior,2016-01-28
+173,5,Mécanique,Junior,2022-01-16
+174,2,Data industrielle,Junior,2017-11-12
+175,5,Data industrielle,Confirmé,2018-09-16
+176,7,Automatisme,Junior,2017-06-17
+177,4,Automatisme,Senior,2018-05-02
+178,3,Automatisme,Senior,2020-07-30
+179,2,Data industrielle,Senior,2019-07-04
+180,4,Automatisme,Confirmé,2022-02-13
+181,8,Mécanique,Confirmé,2020-05-06
+182,3,Data industrielle,Confirmé,2018-12-27
+183,2,Data industrielle,Senior,2015-02-04
+184,5,Data industrielle,Junior,2017-10-01
+185,5,Mécanique,Junior,2021-07-01
+186,1,Data industrielle,Junior,2022-07-18
+187,2,Électrique,Senior,2020-04-03
+188,6,Automatisme,Confirmé,2016-02-18
+189,7,Mécanique,Senior,2020-09-29
+190,2,Mécanique,Junior,2021-04-19
+191,6,Automatisme,Senior,2020-12-07
+192,6,Électrique,Confirmé,2016-01-15
+193,8,Mécanique,Senior,2017-12-29
+194,7,Mécanique,Senior,2019-03-02
+195,6,Automatisme,Confirmé,2015-05-02
+196,1,Mécanique,Senior,2017-11-19
+197,4,Data industrielle,Confirmé,2022-09-02
+198,2,Data industrielle,Senior,2018-10-12
+199,2,Automatisme,Confirmé,2019-03-26
+200,4,Data industrielle,Senior,2018-02-06
+201,2,Data industrielle,Confirmé,2016-03-04
+202,1,Data industrielle,Junior,2021-02-09
+203,5,Électrique,Senior,2016-02-17
+204,3,Data industrielle,Junior,2022-08-11
+205,5,Électrique,Senior,2021-10-11
+206,6,Électrique,Senior,2022-08-02
+207,5,Électrique,Junior,2022-12-26
+208,6,Data industrielle,Senior,2017-04-27
+209,2,Automatisme,Confirmé,2020-09-05
+210,7,Mécanique,Confirmé,2015-12-07
+211,5,Data industrielle,Junior,2021-12-06
+212,6,Mécanique,Junior,2022-08-28
+213,3,Data industrielle,Confirmé,2020-07-24
+214,2,Mécanique,Junior,2015-02-27
+215,1,Automatisme,Junior,2022-07-28
+216,3,Électrique,Junior,2022-06-25
+217,4,Mécanique,Senior,2015-02-17
+218,7,Automatisme,Confirmé,2017-01-06
+219,6,Électrique,Junior,2016-07-25
+220,3,Mécanique,Confirmé,2016-08-07
+221,4,Électrique,Junior,2021-10-08
+222,7,Data industrielle,Junior,2018-09-23
+223,7,Électrique,Junior,2016-01-27
+224,5,Data industrielle,Senior,2019-11-07
+225,5,Automatisme,Senior,2015-06-01
+226,7,Data industrielle,Junior,2023-02-21
+227,5,Électrique,Senior,2022-08-21
+228,7,Data industrielle,Confirmé,2019-10-15
+229,4,Data industrielle,Senior,2021-12-27
+230,4,Électrique,Junior,2021-12-07
+231,8,Data industrielle,Junior,2020-06-27
+232,3,Data industrielle,Junior,2021-07-26
+233,2,Électrique,Junior,2015-01-09
+234,1,Électrique,Confirmé,2015-10-06
+235,3,Data industrielle,Junior,2019-12-30
+236,1,Électrique,Confirmé,2016-04-12
+237,8,Automatisme,Senior,2015-03-16
+238,6,Mécanique,Senior,2020-03-02
+239,7,Électrique,Junior,2016-08-09
+240,7,Data industrielle,Junior,2016-01-16
+241,7,Data industrielle,Senior,2015-10-24
+242,8,Data industrielle,Confirmé,2022-07-12
+243,7,Électrique,Junior,2022-03-26
+244,3,Mécanique,Junior,2021-04-02
+245,4,Automatisme,Confirmé,2017-10-11
+246,7,Automatisme,Senior,2019-04-30
+247,3,Automatisme,Junior,2017-05-16
+248,2,Électrique,Senior,2021-07-31
+249,4,Data industrielle,Junior,2016-02-02
+250,5,Mécanique,Confirmé,2018-06-17
+251,4,Électrique,Confirmé,2017-03-01
+252,3,Automatisme,Confirmé,2017-08-19
+253,4,Mécanique,Senior,2017-07-07
+254,8,Automatisme,Junior,2021-02-08
+255,5,Mécanique,Junior,2021-02-13
+256,2,Automatisme,Senior,2018-10-16
+257,6,Mécanique,Senior,2021-12-01
+258,3,Électrique,Confirmé,2015-08-23
+259,2,Mécanique,Confirmé,2018-12-21
+260,1,Automatisme,Confirmé,2020-06-17
+261,6,Électrique,Senior,2021-02-04
+262,3,Mécanique,Junior,2021-01-31
+263,2,Électrique,Junior,2022-03-06
+264,3,Mécanique,Junior,2019-08-26
+265,3,Électrique,Junior,2015-11-22
+266,3,Automatisme,Senior,2018-04-02
+267,7,Data industrielle,Confirmé,2018-06-20
+268,1,Électrique,Junior,2015-11-25
+269,6,Data industrielle,Confirmé,2021-01-25
+270,4,Automatisme,Junior,2022-01-17
+271,3,Mécanique,Confirmé,2017-04-21
+272,2,Automatisme,Junior,2020-05-16
+273,5,Électrique,Senior,2021-10-20
+274,2,Data industrielle,Junior,2016-08-06
+275,7,Automatisme,Confirmé,2022-12-13
+276,7,Électrique,Confirmé,2017-04-30
+277,7,Data industrielle,Junior,2015-10-08
+278,4,Data industrielle,Confirmé,2020-04-21
+279,5,Automatisme,Confirmé,2019-07-23
+280,7,Automatisme,Junior,2015-03-28
+281,6,Électrique,Confirmé,2023-03-06
+282,3,Mécanique,Confirmé,2018-08-06
+283,3,Data industrielle,Senior,2016-01-17
+284,2,Data industrielle,Junior,2015-03-28
+285,5,Automatisme,Senior,2022-04-28
+286,5,Électrique,Confirmé,2015-01-08
+287,3,Data industrielle,Senior,2017-11-16
+288,3,Électrique,Senior,2022-09-10
+289,4,Automatisme,Senior,2020-12-02
+290,2,Automatisme,Senior,2019-06-10
+291,4,Data industrielle,Junior,2021-12-20
+292,7,Mécanique,Junior,2016-12-28
+293,5,Automatisme,Confirmé,2018-10-19
+294,4,Mécanique,Senior,2019-10-14
+295,1,Automatisme,Junior,2021-04-21
+296,4,Automatisme,Junior,2023-03-10
+297,5,Mécanique,Senior,2019-06-28
+298,5,Automatisme,Confirmé,2019-07-23
+299,7,Data industrielle,Junior,2018-11-05
+300,8,Automatisme,Senior,2019-06-24

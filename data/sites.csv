@@ -1,0 +1,9 @@
+site_id,nom_site,region,date_ouverture
+1,Usine Lille,Hauts-de-France,2010-01-01
+2,Usine Lyon,Auvergne-Rhône-Alpes,2012-03-15
+3,Usine Nantes,Pays de la Loire,2014-06-01
+4,Usine Bordeaux,Nouvelle-Aquitaine,2015-09-01
+5,Usine Toulouse,Occitanie,2016-02-01
+6,Usine Paris,Île-de-France,2008-11-01
+7,Usine Metz,Grand Est,2013-04-01
+8,Usine Marseille,Provence-Alpes-Côte d’Azur,2011-07-01
